@@ -124,8 +124,8 @@ p strong {
 }
 
 .tabs button[aria-selected="true"] {
-  background: var(--roxo);
-  color: var(--sobre-roxo);
+  background: var(--destaque);
+  color: var(--sobre-destaque);
   box-shadow: var(--aura);
 }
 
@@ -147,7 +147,7 @@ p strong {
 .progress {
   height: 8px;
   border-radius: var(--raio-pilula);
-  background: var(--roxo-suave);
+  background: var(--destaque-suave);
   overflow: hidden;
   margin-bottom: var(--e6);
 }
@@ -155,7 +155,7 @@ p strong {
 .progress > div {
   height: 100%;
   border-radius: var(--raio-pilula);
-  background: var(--roxo);
+  background: var(--destaque);
   transition: width var(--medio) var(--curva);
 }
 
@@ -192,18 +192,18 @@ button {
 .task-remove:focus-visible,
 input:focus-visible {
   outline: none;
-  border-color: var(--roxo);
-  box-shadow: 0 0 0 4px var(--roxo-suave);
+  border-color: var(--destaque);
+  box-shadow: 0 0 0 4px var(--destaque-suave);
 }
 
 .btn-primary {
-  background: var(--roxo);
-  color: var(--sobre-roxo);
+  background: var(--destaque);
+  color: var(--sobre-destaque);
   box-shadow: var(--aura);
 }
 
 .btn-primary:hover {
-  background: var(--roxo-hover);
+  background: var(--destaque-hover);
   transform: translateY(-1px);
 }
 
@@ -250,7 +250,7 @@ input:focus-visible {
 }
 
 .task-form input:focus {
-  border-color: var(--roxo);
+  border-color: var(--destaque);
 }
 
 .empty {
@@ -284,7 +284,7 @@ ul {
   width: 20px;
   height: 20px;
   margin: 0;
-  accent-color: var(--roxo);
+  accent-color: var(--destaque);
   cursor: pointer;
 }
 
@@ -322,7 +322,7 @@ ul {
   white-space: nowrap;
 }
 
-/* Selo pílula 24 px, ponto + palavra (roxo = em andamento/em foco). */
+/* Selo pílula 24 px, ponto + palavra (âmbar = em andamento/em foco). */
 .selo {
   display: inline-flex;
   align-items: center;
@@ -331,8 +331,8 @@ ul {
   height: var(--altura-selo);
   padding: 0 var(--e2);
   border-radius: var(--raio-pilula);
-  background: var(--roxo-suave);
-  color: var(--roxo-claro);
+  background: var(--destaque-suave);
+  color: var(--destaque-claro);
   font: 600 12px/1.4 var(--fonte);
   white-space: nowrap;
 }
@@ -343,7 +343,7 @@ ul {
   height: 6px;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: var(--roxo-claro);
+  background: var(--destaque-claro);
 }
 
 .task-remove {

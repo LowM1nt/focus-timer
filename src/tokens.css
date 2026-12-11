@@ -7,25 +7,26 @@
   --fonte: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --fonte-mono: ui-monospace, "Cascadia Code", Menlo, monospace;
 
-  /* Cores — tema escuro "Aurora berinjela" */
+  /* Cores — tema escuro "Aurora berinjela" com destaque âmbar (energia de foco).
+     Estrutura Releasy do portal; só a cor de destaque muda por projeto. */
   --fundo: #110b1b;
-  --halo: radial-gradient(900px 420px at 85% -5%, rgba(155, 77, 255, .30), transparent 70%),
-          radial-gradient(800px 380px at 0% 100%, rgba(214, 92, 255, .16), transparent 70%);
-  --superficie: rgba(30, 19, 45, .85);      /* cartões, dock, listas (vidro leve) */
-  --superficie-solida: #1c1329;             /* modal, painel lateral, toast, Ctrl+K */
-  --superficie-2: #251a36;                  /* hover, chips, botão secundário */
-  --campo: rgba(17, 11, 27, .6);            /* fundo de campo de formulário */
-  --borda: rgba(155, 77, 255, .16);
-  --borda-forte: rgba(155, 77, 255, .45);
-  --texto: #f5effb;
-  --texto-suave: #b3a6c9;
-  --texto-apagado: #7f7396;
+  --halo: radial-gradient(900px 420px at 85% -5%, rgba(245, 158, 11, .28), transparent 70%),
+          radial-gradient(800px 380px at 0% 100%, rgba(251, 146, 60, .14), transparent 70%);
+  --superficie: rgba(43, 26, 14, .85);      /* cartões, dock, listas (vidro leve) */
+  --superficie-solida: #241608;             /* modal, painel lateral, toast, Ctrl+K */
+  --superficie-2: #33200f;                  /* hover, chips, botão secundário */
+  --campo: rgba(26, 14, 5, .6);             /* fundo de campo de formulário */
+  --borda: rgba(245, 158, 11, .16);
+  --borda-forte: rgba(245, 158, 11, .45);
+  --texto: #fdf8ef;
+  --texto-suave: #c9b8a4;
+  --texto-apagado: #97826c;
 
-  --roxo: #9b4dff;            /* destaque/marca: botão primário, item ativo, foco, ponto da logo */
-  --roxo-hover: #a964ff;
-  --roxo-claro: #c89bff;      /* texto roxo sobre fundo escuro, selo "rodando" */
-  --roxo-suave: rgba(155, 77, 255, .16);
-  --sobre-roxo: #ffffff;
+  --destaque: #b45309;            /* destaque/marca: botão primário, item ativo, foco, ponto da logo. Branco sobre ele: ~5,0:1 (AA) */
+  --destaque-hover: #c2410c;      /* hover do destaque. Branco sobre ele: ~5,2:1 (AA) */
+  --destaque-claro: #fbbf24;      /* texto âmbar sobre fundo escuro, selo "em foco" */
+  --destaque-suave: rgba(245, 158, 11, .16);
+  --sobre-destaque: #ffffff;
 
   --ok: #34d399;    --ok-fundo: rgba(52, 211, 153, .13);
   --aviso: #fbbf24; --aviso-fundo: rgba(251, 191, 36, .13);
@@ -33,7 +34,7 @@
 
   /* Brilho: leve (decisão do dono) */
   --vidro: blur(6px);
-  --aura: 0 2px 8px rgba(155, 77, 255, .18);   /* só botão primário e item ativo */
+  --aura: 0 2px 8px rgba(245, 158, 11, .20);   /* só botão primário e item ativo */
   --sombra: 0 10px 30px rgba(10, 4, 22, .5);
   --sombra-flutuante: 0 24px 60px rgba(0, 0, 0, .6);  /* modal, Ctrl+K */
 
@@ -74,24 +75,24 @@
 
 :root[data-theme="light"] {
   --fundo: #f7f4fc;
-  --halo: radial-gradient(900px 420px at 85% -5%, rgba(155, 77, 255, .12), transparent 70%);
+  --halo: radial-gradient(900px 420px at 85% -5%, rgba(245, 158, 11, .12), transparent 70%);
   --superficie: rgba(255, 255, 255, .9);
   --superficie-solida: #ffffff;
-  --superficie-2: #f0eaf9;
+  --superficie-2: #faf1de;
   --campo: #ffffff;
-  --borda: #e6ddf3;
-  --borda-forte: #c9b3ee;
-  --texto: #1a1225;
-  --texto-suave: #5f5371;
-  --texto-apagado: #8a7f9b;
-  --roxo: #8a3df0;
-  --roxo-hover: #7a2fe0;
-  --roxo-claro: #7a2fe0;
-  --roxo-suave: rgba(138, 61, 240, .10);
+  --borda: #f0e3cc;
+  --borda-forte: #dfb56a;
+  --texto: #241708;
+  --texto-suave: #6b5a44;
+  --texto-apagado: #97826a;
+  --destaque: #b45309;
+  --destaque-hover: #92400e;
+  --destaque-claro: #92400e;
+  --destaque-suave: rgba(180, 83, 9, .10);
   --ok: #0f8a5f;    --ok-fundo: #e3f6ee;
   --aviso: #a16207; --aviso-fundo: #fdf3d8;
   --erro: #c8324f;  --erro-fundo: #fde8ec;
-  --aura: 0 2px 8px rgba(138, 61, 240, .16);
+  --aura: 0 2px 8px rgba(180, 83, 9, .16);
   --sombra: 0 8px 24px rgba(40, 20, 70, .08);
   --sombra-flutuante: 0 24px 60px rgba(40, 20, 70, .18);
 }
