@@ -23,8 +23,8 @@ export function TimerDisplay({
   const pct = Math.round(progress(total - remainingSeconds, total) * 100)
 
   return (
-    <section aria-label="Timer">
-      <div role="tablist" aria-label="Tipo de sessão">
+    <section aria-label="Timer" className="timer-card">
+      <div role="tablist" aria-label="Tipo de sessão" className="tabs">
         {PHASES.map((p) => (
           <button
             key={p}
@@ -37,12 +37,13 @@ export function TimerDisplay({
         ))}
       </div>
 
-      <div aria-live="polite" aria-label="Tempo restante">
+      <div aria-live="polite" aria-label="Tempo restante" className="time">
         <strong>{formatTime(remainingSeconds)}</strong>
       </div>
 
       <div
         role="progressbar"
+        className="progress"
         aria-valuenow={pct}
         aria-valuemin={0}
         aria-valuemax={100}
@@ -51,9 +52,13 @@ export function TimerDisplay({
         <div style={{ width: `${pct}%` }} />
       </div>
 
-      <div>
-        <button onClick={onToggle}>{running ? 'Pausar' : 'Começar'}</button>
-        <button onClick={onReset}>Reiniciar</button>
+      <div className="actions">
+        <button onClick={onToggle} className="btn btn-primary">
+          {running ? 'Pausar' : 'Começar'}
+        </button>
+        <button onClick={onReset} className="btn btn-secondary">
+          Reiniciar
+        </button>
       </div>
     </section>
   )

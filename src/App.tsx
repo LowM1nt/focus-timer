@@ -76,7 +76,7 @@ export default function App() {
   return (
     <main>
       <h1>Focus Timer</h1>
-      <p>
+      <p className="intro">
         Pomodoro simples: 25 minutos de foco, 5 de pausa — a cada 4 focos, uma pausa longa
         de 15. Sem conta, sem servidor: tudo fica no seu navegador.
       </p>
@@ -93,7 +93,7 @@ export default function App() {
         onPhaseChange={changePhase}
       />
 
-      <p>
+      <p className="stats">
         Hoje: <strong>{stats.focusSessions} sessão(ões) de foco</strong> ·{' '}
         {stats.focusMinutes} minuto(s) · {completedFocus} concluída(s) nesta visita
       </p>

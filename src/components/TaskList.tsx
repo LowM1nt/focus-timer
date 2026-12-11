@@ -27,10 +27,10 @@ export function TaskList({
   }
 
   return (
-    <section aria-label="Tarefas">
+    <section aria-label="Tarefas" className="tasks-card">
       <h2>Tarefas</h2>
 
-      <div>
+      <div className="task-form">
         <input
           aria-label="Nova tarefa"
           placeholder="O que você vai focar agora?"
@@ -40,15 +40,19 @@ export function TaskList({
             if (e.key === 'Enter') submit()
           }}
         />
-        <button onClick={submit}>Adicionar</button>
+        <button onClick={submit} className="btn btn-primary">
+          Adicionar
+        </button>
       </div>
 
       {tasks.length === 0 ? (
-        <p>Nenhuma tarefa ainda. Adicione uma para associar às sessões de foco.</p>
+        <p className="empty">
+          Nenhuma tarefa ainda. Adicione uma para associar às sessões de foco.
+        </p>
       ) : (
         <ul>
           {sortTasks(tasks).map((task) => (
-            <li key={task.id}>
+            <li key={task.id} className={`task-item${task.done ? ' done' : ''}`}>
               <input
                 type="checkbox"
                 aria-label={`Concluir ${task.title}`}
@@ -56,15 +60,22 @@ export function TaskList({
                 onChange={() => onToggle(task.id)}
               />
               <button
+                className="task-title"
                 onClick={() => onSelect(activeTaskId === task.id ? null : task.id)}
                 aria-pressed={activeTaskId === task.id}
                 title="Associar sessões de foco a esta tarefa"
               >
-                {task.title}
-                {task.focusSessions > 0 && ` · ${task.focusSessions} sessão(ões)`}
-                {activeTaskId === task.id && ' · em foco'}
+                <span className="task-name">{task.title}</span>
+                {task.focusSessions > 0 && (
+                  <span className="task-sessions">· {task.focusSessions} sessão(ões)</span>
+                )}
+                {activeTaskId === task.id && <span className="selo">em foco</span>}
               </button>
-              <button onClick={() => onRemove(task.id)} aria-label={`Remover ${task.title}`}>
+              <button
+                className="task-remove"
+                onClick={() => onRemove(task.id)}
+                aria-label={`Remover ${task.title}`}
+              >
                 ×
               </button>
             </li>
